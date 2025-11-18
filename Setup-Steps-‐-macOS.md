@@ -2,7 +2,7 @@ This is a set of instructions on how to set up this project in macOS.
 
 # GitHub
 1. Generate an `ssh-key` for GitHub if you have not done so already by following the steps outlined in [this linked document](https://docs.github.com/en/authentication/connecting-to-github-with-ssh/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent).
-2. Open a Terminal (macOS) or PowerShell (Windows) window, navigate to your GitHub workspace directory (if applicable), and clone this repository (SSH recommended in order to use the `ssh-key`):
+2. Open a Terminal (macOS) or PowerShell (Windows) window, navigate to your GitHub workspace directory (if applicable), and clone this repository into that folder (SSH recommended in order to use the `ssh-key`, but HTTP and GitHub CLI also work):
 ```
 git clone git@github.com:nrzaman/take-home-assessment-2025.git
 ```
