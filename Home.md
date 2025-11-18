@@ -4,4 +4,4 @@ This is a simple application that displays voter registration information by sta
 
 The frontend was developed in **React.js** using the **Material UI framework**, and the backend was developed in **Python** and **PostgreSQL**.
 
-<img width="1940" height="753" alt="image" src="https://github.com/user-attachments/assets/ea3c102d-fb5e-4c48-b7e6-2bba76c8dfa3" />
+<img alt="Image is a screenshot of the application. There is a header in dark blue that states U.S. Voter Registration, some brief instruction subtitle text, and a table displaying 5 rows of state voter registration data." src="https://github.com/user-attachments/assets/ea3c102d-fb5e-4c48-b7e6-2bba76c8dfa3" />
