@@ -8,7 +8,7 @@ The frontend was developed in **React.js** using the **Material UI framework**, 
 
 # Resources
 ## Take Home Project Instructions
-- [SL/VF Technical Take Home](SL/VF Technical Take Home)
+- [SL/VF Technical Take Home](https://github.com/nrzaman/take-home-assessment-2025/wiki/SL-VF-Technical-Take-Home-Instructions)
 ## Tech Stack
 - [React.js](https://react.dev/)
 - [Material-UI](https://mui.com/material-ui/)
