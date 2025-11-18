@@ -62,7 +62,7 @@ brew install colima
 ```
 colima start
 ```
-5. Confirm that **Docker** is running by running the following command in Terminal (macOS) or PowerShell (Windows):
+5. Confirm that **Docker** is running by running the following command in Terminal:
 ```
 docker ps
 ```
@@ -72,18 +72,18 @@ docker ps
 ```
 brew install postgresql@vv
 ```
-2. (Optional) Update [src/config/db_config.json](src/config/db_config.json) with your custom database credentials (username and password).
+2. (Optional) Update `src/config/db_config.json` with your custom database credentials (username and password).
 3. In a new Terminal window, run the following command to create your credentials for the database: 
 ```
 docker run -p 5432:5432 -e POSTGRES_PASSWORD=[PASSWORD] -e POSTGRES_USER=[USERNAME] postgres
 ```
-- Replace `[PASSWORD]` with the password specified in [src/config/db_config.json](src/config/db_config.json)
-- Replace `[USERNAME]` is the username specified in [src/config/db_config.json](src/config/db_config.json)
+- Replace `[PASSWORD]` with the password specified in `src/config/db_config.json`
+- Replace `[USERNAME]` is the username specified in `src/config/db_config.json`
 4. Run the following command in your original Terminal window to create and populate the database:
 ```
 npm run db:create-db
 ```
 
 # Troubleshooting
-1. **Port already in use:** Change the port in [src/config/local_api.json](src/config/local_api.json) (default 4000).
+1. **Port already in use:** Change the port in `src/config/local_api.json` (default 4000).
 2. **zsh: command not found: (command_name):** Make sure that the library / package associated with the `(command name)` is installed using `brew install` or `npm install`.
