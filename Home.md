@@ -1,4 +1,4 @@
-Welcome to the take-home-assessment-2025 wiki!
+Welcome to the `take-home-assessment-2025` wiki!
 
 This is a simple application that displays voter registration information by state. A user can use this to view relevant voter registration information for all U.S. states (and District of Colombia).
 
